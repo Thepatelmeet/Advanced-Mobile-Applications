@@ -5,7 +5,8 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:padding="24dp">
+    android:padding="24dp"
+    android:background="#FFFFFF">
 
     <!-- Welcome message -->
     <TextView
@@ -14,7 +15,7 @@
         android:layout_height="wrap_content"
         android:textSize="22sp"
         android:textStyle="bold"
-        android:layout_marginBottom="24dp"/>
+        android:layout_marginBottom="32dp"/>
 
     <!-- Email button -->
     <Button
@@ -32,12 +33,13 @@
         android:text="Open Maps"
         android:layout_marginBottom="12dp"/>
 
-    <!-- Go to Chat button — NEW -->
+    <!-- Go to Chat button -->
     <Button
         android:id="@+id/btnGoToChat"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Go to Chat"
-        android:layout_marginBottom="12dp"/>
+        android:backgroundTint="#25D366"
+        android:textColor="#FFFFFF"/>
 
 </LinearLayout>

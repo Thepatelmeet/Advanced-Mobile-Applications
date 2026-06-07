@@ -7,6 +7,7 @@
 package com.MeetPatel.lab01
 
 import android.os.Bundle
+import android.widget.Button
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 
@@ -23,5 +24,10 @@ class DetailActivity : AppCompatActivity() {
         // Display in the TextViews
         findViewById<TextView>(R.id.tvDetailMessage).text = "Message: $messageText"
         findViewById<TextView>(R.id.tvDetailType).text = "Type: $messageType"
+
+        // Back button goes back to previous screen
+        findViewById<Button>(R.id.btnBack).setOnClickListener {
+            finish()
+        }
     }
 }
