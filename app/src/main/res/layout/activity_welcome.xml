@@ -1,31 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:gravity="center"
-    android:padding="32dp">
+    android:padding="24dp">
 
+    <!-- Welcome message -->
     <TextView
         android:id="@+id/tvWelcome"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Welcome back,"
-        android:textSize="24sp"
+        android:textSize="22sp"
         android:textStyle="bold"
-        android:layout_marginBottom="48dp"/>
+        android:layout_marginBottom="24dp"/>
 
+    <!-- Email button -->
     <Button
         android:id="@+id/btnEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Open Email"
-        android:layout_marginBottom="16dp"/>
+        android:text="Send Email"
+        android:layout_marginBottom="12dp"/>
 
+    <!-- Maps button -->
     <Button
         android:id="@+id/btnMaps"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Open Google Maps"/>
+        android:text="Open Maps"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Go to Chat button — NEW -->
+    <Button
+        android:id="@+id/btnGoToChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Go to Chat"
+        android:layout_marginBottom="12dp"/>
 
 </LinearLayout>

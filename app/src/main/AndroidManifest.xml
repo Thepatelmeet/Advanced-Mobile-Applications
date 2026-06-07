@@ -12,11 +12,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Lab01">
 
-        <!-- WelcomeActivity — second screen -->
-        <activity
-            android:name=".WelcomeActivity"
-            android:exported="false" />
-
         <!-- MainActivity — first screen / launcher -->
         <activity
             android:name=".MainActivity"
@@ -26,6 +21,21 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- WelcomeActivity — second screen after login -->
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="false" />
+
+        <!-- ChatActivity — chat screen for Lab 2 -->
+        <activity
+            android:name=".ChatActivity"
+            android:exported="false" />
+
+        <!-- DetailActivity — shows individual message details -->
+        <activity
+            android:name=".DetailActivity"
+            android:exported="false" />
 
     </application>
 
